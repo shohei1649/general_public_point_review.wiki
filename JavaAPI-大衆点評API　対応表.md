@@ -1,15 +1,15 @@
-##APIの実行フロー
+# APIの実行フロー
 
 ![API実行フロー](/Users/shohei.yamamoto/Desktop/plantuml-data/api_flow.svg)
 
 
-##確認内容
+#　確認内容
 
 ###1. JavaAPIへの値のマッピング(パラメータ名、対応方法)が正しいかどうか？
 ###2. 大衆点評の注文APIの中でJavaAPI側で使用していないパラメータの中にデータベースに残す必要のあるパラメータが存在するかどうか？
 
 
-##大衆点評の注文APIのパラメータ一覧(dianping.order.occupy)
+#　大衆点評の注文APIのパラメータ一覧(dianping.order.occupy)
 
 ###◯：該当、ー：該当しない、△：直接は該当しないが使用、×：必須でない
 
@@ -76,7 +76,7 @@
 
 
 
-##JavaAPI
+#　JavaAPI
 
 
 __JAVA\_API=(java\_param\_name,required,comment)__
@@ -133,7 +133,7 @@ __OCCUPY\_API=(occupy\_param\_name,required,note)__
 
 
 
-##新API→大衆点評APIレスポンス
+#　新API→大衆点評APIレスポンス
 
 
 |No|Case|code|ota\_order\_status|msg|is\_success|note|
@@ -150,7 +150,7 @@ __OCCUPY\_API=(occupy\_param\_name,required,note)__
 
 
 
-##疑問点・懸念事項
+#　疑問点・懸念事項
 - 定義域情報が載っていない(文字数制限,数値の最小値・最大値,文字列のフォーマット)
 - 大衆点評APIのlong型からGoaのInteger型へのコンバートが問題なくできるか
 　
