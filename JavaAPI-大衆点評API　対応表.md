@@ -1,13 +1,12 @@
 ## APIの実行フロー
 
-![API実行フロー](/Users/shohei.yamamoto/Desktop/plantuml-data/api_flow.svg)
+![API実行フロー](wiki/api_flow.svg)
 
 
 ##　確認内容
 
-##　1. JavaAPIへの値のマッピング(パラメータ名、対応方法)が正しいかどうか？
-##　2. 大衆点評の注文APIの中でJavaAPI側で使用していないパラメータの中にデータベースに残す必要のあるパラメータが存在するかどうか？
-
+1. JavaAPIへの値のマッピング(パラメータ名、対応方法)が正しいかどうか？
+2. 大衆点評の注文APIの中でJavaAPI側で使用していないパラメータの中にデータベースに残す必要のあるパラメータが存在するかどうか？
 
 #　大衆点評の注文APIのパラメータ一覧(dianping.order.occupy)
 
