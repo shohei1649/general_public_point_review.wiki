@@ -1,6 +1,6 @@
 ## APIの実行フロー
 
-![API実行フロー](./api_flow.svg)
+![API実行フロー](wiki/api_flow.svg)
 
 ##　確認内容
 
