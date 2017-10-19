@@ -2,7 +2,6 @@
 
 ![API実行フロー](wiki/api_flow.svg)
 
-
 ##　確認内容
 
 1. JavaAPIへの値のマッピング(パラメータ名、対応方法)が正しいかどうか？
@@ -75,7 +74,7 @@
 
 
 
-#　JavaAPI
+## JavaAPI
 
 
 __JAVA\_API=(java\_param\_name,required,comment)__
@@ -132,7 +131,7 @@ __OCCUPY\_API=(occupy\_param\_name,required,note)__
 
 
 
-#　新API→大衆点評APIレスポンス
+## 新API→大衆点評APIレスポンス
 
 
 |No|Case|code|ota\_order\_status|msg|is\_success|note|
@@ -149,7 +148,7 @@ __OCCUPY\_API=(occupy\_param\_name,required,note)__
 
 
 
-#　疑問点・懸念事項
+## 疑問点・懸念事項
 - 定義域情報が載っていない(文字数制限,数値の最小値・最大値,文字列のフォーマット)
 - 大衆点評APIのlong型からGoaのInteger型へのコンバートが問題なくできるか
 　
