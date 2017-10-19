@@ -1,15 +1,14 @@
 ## APIの実行フロー
 
-![API実行フロー](wiki/api_flow.svg)
-
-##　確認内容
+![api実行フロー図](wiki/api_flow.svg)
+## 確認内容
 
 1. JavaAPIへの値のマッピング(パラメータ名、対応方法)が正しいかどうか？
 2. 大衆点評の注文APIの中でJavaAPI側で使用していないパラメータの中にデータベースに残す必要のあるパラメータが存在するかどうか？
 
-#　大衆点評の注文APIのパラメータ一覧(dianping.order.occupy)
+## 大衆点評の注文APIのパラメータ一覧(dianping.order.occupy)
 
-## ◯：該当、ー：該当しない、△：直接は該当しないが使用、×：必須でない
+ ### ◯：該当、ー：該当しない、△：直接は該当しないが使用、×：必須でない
 
 
 |No|param\_name|required|comment(eng)|java\_mapping|note|check
