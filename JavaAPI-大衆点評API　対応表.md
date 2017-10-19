@@ -1,17 +1,17 @@
-# APIの実行フロー
+## APIの実行フロー
 
 ![API実行フロー](/Users/shohei.yamamoto/Desktop/plantuml-data/api_flow.svg)
 
 
-#　確認内容
+##　確認内容
 
-###1. JavaAPIへの値のマッピング(パラメータ名、対応方法)が正しいかどうか？
-###2. 大衆点評の注文APIの中でJavaAPI側で使用していないパラメータの中にデータベースに残す必要のあるパラメータが存在するかどうか？
+##　1. JavaAPIへの値のマッピング(パラメータ名、対応方法)が正しいかどうか？
+##　2. 大衆点評の注文APIの中でJavaAPI側で使用していないパラメータの中にデータベースに残す必要のあるパラメータが存在するかどうか？
 
 
 #　大衆点評の注文APIのパラメータ一覧(dianping.order.occupy)
 
-###◯：該当、ー：該当しない、△：直接は該当しないが使用、×：必須でない
+## ◯：該当、ー：該当しない、△：直接は該当しないが使用、×：必須でない
 
 
 |No|param\_name|required|comment(eng)|java\_mapping|note|check
@@ -160,11 +160,3 @@ __OCCUPY\_API=(occupy\_param\_name,required,note)__
 
 - 大衆点評側のレスポンスパラメータで要求されるcodeやOrderStatusの値がエラー時は結構曖昧であるため、設計の際はある程度フィーリングで決めて良いのか
 <br>※codeに入れる値が包含関係にあるケースが存在し、その場合、より詳細な方を返すべきか。(例、リクエストパラメータに謝りがある場合、Bad Request(400)を返すべきであるが、その値がProduct IDだった場合、Prodcut Id dose not exist or an error(1001)を返すべきか？また、Parameter is null+\[specific parameters\](1007)なども存在したりする。)
-
-
-
-
-
-
-
-
